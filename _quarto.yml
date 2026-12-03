@@ -11,10 +11,10 @@ project:
 website:
   title: "PictoMotion"
   description: "A pictorial, observation-based screening of children's fundamental movement skills."
-  favicon: images/brand/favicon.svg
+  favicon: images/brand/pictomotion-favicon-512.png
   open-graph: true
   navbar:
-    logo: "images/brand/pictomotion-horizontal-dark.svg"
+    logo: "images/brand/pictomotion-horizontal-reverse.svg"
     logo-alt: "PictoMotion logo"
     title: false
     collapse-below: lg
