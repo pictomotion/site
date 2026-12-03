@@ -3,6 +3,7 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - about.qmd
   resources:
     - home.js
     - images/brand/*
@@ -25,6 +26,8 @@ website:
         text: How it works
       - href: index.qmd#rubric
         text: The pictures
+      - href: about.qmd
+        text: About
     right:
       - text: FG-COMPASS
         href: https://fgcompass.com/

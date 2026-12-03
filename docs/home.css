@@ -190,3 +190,11 @@ body.quarto-dark .pm .design { background:#12304A; border:1px solid var(--line);
 @media (max-width:860px) { .pm .links { grid-template-columns:minmax(0,1fr); } }
 .pm .pilot table, .pm .pilot thead, .pm .pilot tbody, .pm .pilot tr, .pm .pilot th, .pm .pilot td { background:transparent !important; --bs-table-bg:transparent; box-shadow:none; }
 .pm section[id] { scroll-margin-top:72px; }
+
+/* About page */
+.pm-person { display:grid; grid-template-columns:180px minmax(0,1fr); gap:28px; align-items:start; margin:8px 0 12px; }
+.pm-person > p:first-child { margin:0; }
+.pm-portrait { width:180px; height:180px; object-fit:cover; border-radius:var(--bs-border-radius-lg, 1rem); display:block; }
+.pm-person-body h3 { margin-top:0; }
+.pm-role { display:block; color:var(--bs-secondary-color); font-weight:600; margin:-4px 0 14px; }
+@media (max-width:600px) { .pm-person { grid-template-columns:minmax(0,1fr); } .pm-portrait { width:140px; height:140px; } }

@@ -1,0 +1,34 @@
+---
+title: "About PictoMotion"
+subtitle: "Who made the tool and where it comes from."
+toc: true
+toc-title: "On this page"
+---
+
+PictoMotion is a picture-based screening of children's fundamental movement skills. It grew out of the decision trees of [FG-COMPASS](https://fgcompass.com/), the Furtado–Gallagher Children Observational Movement Pattern Assessment System, and uses its drawings so that a rater can match what a child does to one of four pictures instead of reading written criteria. See [how it works](index.qmd#how-it-works).
+
+## Developer {#developer}
+
+::: {.pm-person}
+![](https://drfurtado.github.io/site/assets/img/portrait.jpg){.pm-portrait fig-alt="Portrait of Ovande Furtado Jr."}
+
+::: {.pm-person-body}
+### Ovande Furtado Jr., Ph.D.
+
+[Creator and developer of PictoMotion · Co-developer of FG-COMPASS]{.pm-role}
+
+Ovande Furtado Jr. holds a B.A. in Physical Education from the Federal University of Paraná (Curitiba, Brazil) and an M.S. and Ph.D. in Motor Behavior from the University of Pittsburgh. His research focuses on validating observational models in psychomotor assessment tools and on the links between motor skill competence, perceived motor competence, physical activity and body composition.
+
+**Education**
+
+- Ph.D. in Motor Behavior, 2009, University of Pittsburgh
+- M.S. in Motor Behavior, 2004, University of Pittsburgh
+- B.A. in Physical Education K-12, 1998, Federal University of Paraná, Brazil
+
+[drfurtado on GitHub](https://github.com/drfurtado){.btn .btn-outline-secondary .btn-sm}
+:::
+:::
+
+## Origins {#origins}
+
+FG-COMPASS began as Dr. Furtado's doctoral work at the University of Pittsburgh with his mentor, Jere D. Gallagher, and drew on their years running the Kinder Kinetics movement program for young children. PictoMotion takes the drawings behind FG-COMPASS and turns them into a quick screen: a teacher can see a child's level at a glance and follow up with a full FG-COMPASS assessment when a child needs a closer look.
