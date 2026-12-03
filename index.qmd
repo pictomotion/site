@@ -111,7 +111,7 @@ toc: false
     </div>
 
     <div class="skill-block">
-      <div class="skill-head"><h3>Striking</h3><span>Object-control skill, batting off a tee or a toss</span></div>
+      <div class="skill-head"><h3>Striking</h3><span>Object-control skill, batting a tossed ball</span></div>
       <div class="plates">
         <figure class="plate l1"><div class="art"><img src="images/rubric/strike-1.png" alt="Striking, level 1 drawing sequence" loading="lazy"></div><figcaption><b>1</b><strong>Level 1</strong></figcaption></figure>
         <figure class="plate l2"><div class="art"><img src="images/rubric/strike-2.png" alt="Striking, level 2 drawing sequence" loading="lazy"></div><figcaption><b>2</b><strong>Level 2</strong></figcaption></figure>
