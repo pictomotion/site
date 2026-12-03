@@ -40,6 +40,39 @@ Ovande Furtado Jr. holds a B.A. in Physical Education from the Federal Universit
 
 FG-COMPASS began as Dr. Furtado's doctoral work at the University of Pittsburgh with his mentor, Jere D. Gallagher, and drew on their years running the Kinder Kinetics movement program for young children. PictoMotion takes the drawings behind FG-COMPASS and turns them into a quick screen: a teacher can see a child's level at a glance and follow up with a full FG-COMPASS assessment when a child needs a closer look.
 
+## The study {#study}
+
+A screening tool is only useful if it gives the same answer no matter who uses it. A reliability study is testing PictoMotion for hopping and striking: can different raters, using only pictures, agree on a child's level?
+
+**Three questions**
+
+1. **Inter-rater reliability.** Do trained raters agree with each other? Target: weighted kappa κ~w~ ≥ .75 for each skill.
+2. **Intra-rater reliability.** Does each rater give the same score a week later? Target: κ~w~ ≥ .75 across two sessions.
+3. **Agreement with an expert.** Do trained raters match an expert's ratings, the usual gold standard? Target: κ~w~ ≥ .75.
+
+Agreement is measured with quadratic-weighted kappa, with Bland–Altman plots to look for systematic differences between raters and the expert.
+
+**Design**
+
+- **10** trained kinesiology raters, split between hopping and striking
+- **48** short videos of children aged 5–10 (24 hopping, 24 striking)
+- **2** rating sessions, one week apart, with videos re-randomized
+- Scores recorded on an iPad in a custom data-collection app, using an image-only rubric
+
+**Pilot study (Dobbs, Kohli & Furtado, 2015)**
+
+Undergraduate raters compared with an expert already showed good agreement.
+
+| Skill    | κ~w~ | 95% CI    | Agreement |
+|----------|------|-----------|-----------|
+| Hopping  | .802 | .760–.845 | 78.1%     |
+| Striking | .756 | .701–.812 | 78.4%     |
+
+## Study team {#team}
+
+- **Brittney Golnick**, principal investigator. M.S. candidate, Kinesiology, California State University, Northridge.
+- **Ovande Furtado Jr., Ph.D.**, faculty advisor.
+
 ## Collaborators {#collaborators}
 
 PictoMotion has benefited from the help of students and colleagues along the way. Special thanks to **Ian Dobbs** and **Devyani Kohli**, who ran the first pilot study of the pictorial approach in 2015 and showed that raters using only pictures could agree well with an expert.
