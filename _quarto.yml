@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+  resources:
+    - home.js
+    - images/brand/*
+    - images/rubric/*.png
+
+website:
+  title: "PictoMotion"
+  description: "A pictorial, observation-based screening of children's fundamental movement skills."
+  favicon: images/brand/favicon.svg
+  open-graph: true
+  navbar:
+    logo: "images/brand/pictomotion-horizontal-dark.svg"
+    logo-alt: "PictoMotion logo"
+    title: false
+    collapse-below: lg
+    left:
+      - href: index.qmd
+        text: Home
+      - href: index.qmd#how-it-works
+        text: How it works
+      - href: index.qmd#rubric
+        text: The pictures
+    right:
+      - text: FG-COMPASS
+        href: https://fgcompass.com/
+        icon: box-arrow-up-right
+        aria-label: "FG-COMPASS, the assessment PictoMotion grew out of"
+      - icon: github
+        href: https://github.com/pictomotion
+        aria-label: GitHub
+
+  page-footer:
+    left: "© 2026 PictoMotion"
+    right:
+      - icon: github
+        href: https://github.com/pictomotion
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme-dark.scss]
+    css: [home.css]
+    toc: false
+    lang: en
