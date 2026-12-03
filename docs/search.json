@@ -21,11 +21,11 @@
     "text": "Origins\nFG-COMPASS began as Dr. Furtado’s doctoral work at the University of Pittsburgh with his mentor, Jere D. Gallagher, and drew on their years running the Kinder Kinetics movement program for young children. PictoMotion takes the drawings behind FG-COMPASS and turns them into a quick screen: a teacher can see a child’s level at a glance and follow up with a full FG-COMPASS assessment when a child needs a closer look."
   },
   {
-    "objectID": "about.html#study",
-    "href": "about.html#study",
+    "objectID": "about.html#publications",
+    "href": "about.html#publications",
     "title": "About PictoMotion",
-    "section": "The study",
-    "text": "The study\nA screening tool is only useful if it gives the same answer no matter who uses it. A reliability study is testing PictoMotion for hopping and striking: can different raters, using only pictures, agree on a child’s level?\nThree questions\n\nInter-rater reliability. Do trained raters agree with each other? Target: weighted kappa κw ≥ .75 for each skill.\nIntra-rater reliability. Does each rater give the same score a week later? Target: κw ≥ .75 across two sessions.\nAgreement with an expert. Do trained raters match an expert’s ratings, the usual gold standard? Target: κw ≥ .75.\n\nAgreement is measured with quadratic-weighted kappa, with Bland–Altman plots to look for systematic differences between raters and the expert.\nDesign\n\n10 trained kinesiology raters, split between hopping and striking\n48 short videos of children aged 5–10 (24 hopping, 24 striking)\n2 rating sessions, one week apart, with videos re-randomized\nScores recorded on an iPad in a custom data-collection app, using an image-only rubric\n\nPilot study (Dobbs, Kohli & Furtado, 2015)\nUndergraduate raters compared with an expert already showed good agreement.\n\n\n\nSkill\nκw\n95% CI\nAgreement\n\n\n\n\nHopping\n.802\n.760–.845\n78.1%\n\n\nStriking\n.756\n.701–.812\n78.4%"
+    "section": "Publications and presentations",
+    "text": "Publications and presentations\nPictoMotion was first developed under the name Pictorial Scale of Fundamental Movement Skills (PSFMS).\nTheses and articles\n\nGolnick, B. (2025). Pictorial assessment of fundamental movement skills: Expert agreement and rater reliability in children’s striking and hopping [Master’s thesis, California State University, Northridge]. https://scholarworks.calstate.edu/concern/theses/79408721v\nGolnick, B., & Furtado, O., Jr. (in preparation). Pictorial assessment of fundamental movement skills: Expert agreement and rater reliability in children’s striking and hopping.\n\nOral presentations\n\nGolnick, B., & Furtado, O., Jr. (2025). Pictorial assessment of fundamental movement skills. 2025 CSUNposium, California State University, Northridge.\nDobbs, I., Kohli, D., & Furtado, O. (2015). A new pictorial instrument for assessing fundamental movement skill development: A pilot study. 60th Annual Conference of the Western Society for Kinesiology and Wellness, Reno, NV."
   },
   {
     "objectID": "about.html#team",
