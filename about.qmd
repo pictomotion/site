@@ -15,7 +15,7 @@ PictoMotion is a picture-based screening of children's fundamental movement skil
 ::: {.pm-person-body}
 ### Ovande Furtado Jr., Ph.D.
 
-[Creator and developer of PictoMotion · Co-developer of FG-COMPASS]{.pm-role}
+[Professor, California State University, Northridge · Creator and developer of PictoMotion]{.pm-role}
 
 Ovande Furtado Jr. holds a B.A. in Physical Education from the Federal University of Paraná (Curitiba, Brazil) and an M.S. and Ph.D. in Motor Behavior from the University of Pittsburgh. His research focuses on validating observational models in psychomotor assessment tools and on the links between motor skill competence, perceived motor competence, physical activity and body composition.
 
@@ -24,6 +24,13 @@ Ovande Furtado Jr. holds a B.A. in Physical Education from the Federal Universit
 - Ph.D. in Motor Behavior, 2009, University of Pittsburgh
 - M.S. in Motor Behavior, 2004, University of Pittsburgh
 - B.A. in Physical Education K-12, 1998, Federal University of Paraná, Brazil
+
+**Experience**
+
+- Professor, California State University, Northridge, CA (2013–present). Teaches motor behavior and statistics.
+- Associate Professor, Eastern Illinois University, Charleston, IL (2007–2013). Taught motor behavior and statistics.
+- Physical Education Teacher K-12, Falk Lab School, Pittsburgh, PA (2006–2007). Taught motor skill development.
+- Co-Director, Kinder Kinetics Movement Program, University of Pittsburgh (2004–2007).
 
 [drfurtado on GitHub](https://github.com/drfurtado){.btn .btn-outline-secondary .btn-sm}
 :::
