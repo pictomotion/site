@@ -32,3 +32,7 @@ Ovande Furtado Jr. holds a B.A. in Physical Education from the Federal Universit
 ## Origins {#origins}
 
 FG-COMPASS began as Dr. Furtado's doctoral work at the University of Pittsburgh with his mentor, Jere D. Gallagher, and drew on their years running the Kinder Kinetics movement program for young children. PictoMotion takes the drawings behind FG-COMPASS and turns them into a quick screen: a teacher can see a child's level at a glance and follow up with a full FG-COMPASS assessment when a child needs a closer look.
+
+## Collaborators {#collaborators}
+
+PictoMotion has benefited from the help of students and colleagues along the way. Special thanks to **Ian Dobbs** and **Devyani Kohli**, who ran the first pilot study of the pictorial approach in 2015 and showed that raters using only pictures could agree well with an expert.
