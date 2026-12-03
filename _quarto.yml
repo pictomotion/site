@@ -10,7 +10,7 @@ project:
 
 website:
   title: "PictoMotion"
-  description: "A pictorial, observation-based screening of children's fundamental movement skills, and the study testing how reliably raters use it."
+  description: "A pictorial, observation-based screening of children's fundamental movement skills."
   favicon: images/brand/favicon.svg
   open-graph: true
   navbar:
@@ -25,10 +25,6 @@ website:
         text: How it works
       - href: index.qmd#rubric
         text: The pictures
-      - href: index.qmd#study
-        text: The study
-      - href: index.qmd#team
-        text: Team
     right:
       - text: FG-COMPASS
         href: https://fgcompass.com/
