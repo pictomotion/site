@@ -11,8 +11,8 @@
   var levels = {
     1: ['Initial', 'The earliest pattern a child shows for this skill.'],
     2: ['Emerging', 'Some key features are appearing, but not consistently.'],
-    3: ['Refining', 'Most of the mature pattern, with a few pieces missing.'],
-    4: ['Proficient', 'The most mature pattern for this skill.']
+    3: ['Refining', 'Most of the proficient pattern, with a few pieces missing.'],
+    4: ['Proficient', 'The proficient pattern for this skill.']
   };
   var state = { skill: 'hop', level: 4 };
 
