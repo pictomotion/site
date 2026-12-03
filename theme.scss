@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// PictoMotion brand (light). Sibling of the FG-COMPASS kit: same navy base, coral identity.
+$pm-navy:      #14304A;
+$pm-deep:      #0B2036;
+$pm-coral:     #FF6F59;
+$pm-coral-ink: #B8412E;  // coral darkened for text/links on light (5.3:1)
+$pm-sky:       #5BC0EB;
+$pm-ink:       #172A38;
+$pm-paper:     #F7F8FA;
+
+$primary:    $pm-coral-ink;
+$secondary:  $pm-navy;
+$body-bg:    $pm-paper;
+$body-color: $pm-ink;
+$link-color: $pm-coral-ink;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-weight: 800;
+$headings-color: $pm-navy;
+$font-size-root: 17px;
+
+$navbar-bg: $pm-deep;
+$navbar-fg: #D3DDE6;
+$navbar-hl: $pm-coral;
+$footer-bg: $pm-deep;
+$footer-fg: #B9C7D3;
+
+$border-radius: .75rem;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+h1, h2, h3, h4, h5, h6 { letter-spacing: -.02em; }
+.navbar { border-bottom: 1px solid rgba(160, 190, 215, .2); }
+.nav-footer a { color: $pm-coral; }
