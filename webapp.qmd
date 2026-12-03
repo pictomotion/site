@@ -1,0 +1,25 @@
+---
+title: "Web app"
+subtitle: "Rate children's movement skills by tapping a picture, right in your browser."
+toc: true
+toc-title: "On this page"
+---
+
+[Coming soon]{.pm-badge}
+
+The PictoMotion web app will walk you through each skill with its four drawings. Watch the child, tap the picture that looks most like what you saw, and you have the child's level from 1 to 4. It is being designed to work on phones, tablets and laptops, so you can use it in the gym, on the playground or in the clinic.
+
+[Open the web app]{.btn .btn-secondary .disabled aria-disabled="true"} [See the pictures](index.qmd#rubric){.btn .btn-outline-secondary}
+
+## What it will do {#what-it-will-do}
+
+- **Hopping and striking.** The two skills covered so far, each with four drawings from the earliest pattern to proficient.
+- **One tap per child.** Pick the closest picture; no written criteria to read during rating.
+- **Setup and instructions.** For each skill, what to set up, what to say to the child, and notes for the rater.
+- **Session results.** A table of levels by child and skill that you can download as a CSV file or print.
+
+## Privacy {#privacy}
+
+The app is being built so that nothing is sent online. Ratings will stay in the browser on your device, and you will be able to download a copy of your session as a CSV file at any time. That makes it suitable for teaching and practice: students can rate classmates without creating accounts, and no children's data leaves the device.
+
+Want to know when it launches? Watch the project on [GitHub](https://github.com/pictomotion).

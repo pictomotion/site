@@ -214,3 +214,7 @@ body.quarto-dark .pm .design { background:#12304A; border:1px solid var(--line);
   .pm .how-art-copy .eyebrow { color:var(--coral-ink); }
   .pm .how-art-copy .lead { color:var(--muted); }
 }
+
+/* Status badge (web app page) */
+.pm-badge { display:inline-block; padding:4px 12px; border-radius:999px; background:#FDE7E2; color:#B8412E; font-size:.8rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:8px; }
+body.quarto-dark .pm-badge { background:#3A2A2F; color:#FF8C7A; }
