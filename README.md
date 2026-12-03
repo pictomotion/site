@@ -14,15 +14,3 @@ It is designed for teachers, coaches and therapists who need a fast check that f
 - **Striking**: an object-control skill, batting a tossed ball.
 
 Each skill has four drawings, one per level. Children who score low can be followed up with a fuller assessment.
-
-## About this repository
-
-This repository holds the source for the PictoMotion website. It is built with [Quarto](https://quarto.org), and the finished site in `docs/` is published with GitHub Pages.
-
-To rebuild it after making changes:
-
-```bash
-quarto render   # writes the site to docs/
-```
-
-Commit the updated `docs/` folder along with your changes.
