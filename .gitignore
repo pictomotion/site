@@ -1,3 +1,15 @@
 /.quarto/
 **/*.quarto_ipynb
 .DS_Store
+
+# AI assistant and editor tooling (keep out of this public repo)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.cursor/
+.cursorrules
+.aider*
+.github/copilot-instructions.md
+.vscode/
+.idea/
