@@ -128,8 +128,8 @@ body.quarto-dark .pm {
 .pm .skill-head span { color:var(--muted); font-size:.95rem; }
 .pm .plates { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
 .pm .plate { margin:0; background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); overflow:hidden; }
-.pm .plate .art { background:#fff; padding:14px; border-bottom:4px solid var(--lv); }
-.pm .plate img { width:100%; height:auto; display:block; }
+.pm .plate .art { background:#fff; padding:14px; border-bottom:4px solid var(--lv); aspect-ratio:2 / 1; display:flex; align-items:center; justify-content:center; }
+.pm .plate img { width:100%; height:100%; object-fit:contain; display:block; }
 .pm .plate figcaption { padding:14px 18px; display:flex; align-items:center; gap:10px; }
 .pm .plate figcaption b { width:32px; height:32px; border-radius:9px; background:var(--lv); color:#0B2036; display:grid; place-items:center; font-weight:800; flex:none; }
 .pm .plate figcaption strong { color:var(--head); }
