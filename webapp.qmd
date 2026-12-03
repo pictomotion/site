@@ -9,8 +9,6 @@ toc-title: "On this page"
 
 The PictoMotion web app will walk you through each skill with its four drawings. Watch the child, tap the picture that looks most like what you saw, and you have the child's level from 1 to 4. It is being designed to work on phones, tablets and laptops, so you can use it in the gym, on the playground or in the clinic.
 
-[Open the web app]{.btn .btn-secondary .disabled aria-disabled="true"} [See the pictures](index.qmd#rubric){.btn .btn-outline-secondary}
-
 ## What it will do {#what-it-will-do}
 
 - **Hopping and striking.** The two skills covered so far, each with four drawings from the earliest pattern to proficient.
