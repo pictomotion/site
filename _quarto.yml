@@ -35,7 +35,7 @@ website:
         aria-label: GitHub
 
   page-footer:
-    left: "© 2026 PictoMotion · Department of Kinesiology, California State University, Northridge"
+    left: "© 2026 PictoMotion"
     right:
       - icon: github
         href: https://github.com/pictomotion
