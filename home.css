@@ -198,3 +198,19 @@ body.quarto-dark .pm .design { background:#12304A; border:1px solid var(--line);
 .pm-person-body h3 { margin-top:0; }
 .pm-role { display:block; color:var(--bs-secondary-color); font-weight:600; margin:-4px 0 14px; }
 @media (max-width:600px) { .pm-person { grid-template-columns:minmax(0,1fr); } .pm-portrait { width:140px; height:140px; } }
+
+/* How it works illustration (light artwork, so copy over it keeps fixed dark colours) */
+.pm .how-art { position:relative; margin-bottom:clamp(28px,4vw,44px); border-radius:var(--r-lg); overflow:hidden; background:#F0E9E6; border:1px solid var(--line); }
+.pm .how-art img { display:block; width:100%; height:auto; }
+.pm .how-art-copy { position:absolute; top:0; right:0; bottom:0; width:38%; display:grid; align-content:center; gap:14px; padding:clamp(20px,3.5vw,48px); }
+.pm .how-art-copy h2 { margin:0; color:#14304A; }
+.pm .how-art-copy .eyebrow { margin:0; color:#B8412E; }
+.pm .how-art-copy .lead { margin:0; color:#3E4F5E; font-size:1.05rem; }
+@media (max-width:900px) {
+  .pm .how-art { background:transparent; border:0; border-radius:0; overflow:visible; }
+  .pm .how-art img { border-radius:var(--r-lg); border:1px solid var(--line); }
+  .pm .how-art-copy { position:static; width:auto; padding:24px 0 0; }
+  .pm .how-art-copy h2 { color:var(--head, inherit); }
+  .pm .how-art-copy .eyebrow { color:var(--coral-ink); }
+  .pm .how-art-copy .lead { color:var(--muted); }
+}

@@ -8,6 +8,7 @@ project:
     - home.js
     - images/brand/*
     - images/rubric/*.png
+    - images/scenes/*
 
 website:
   title: "PictoMotion"
