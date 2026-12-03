@@ -54,11 +54,6 @@ PictoMotion was first developed under the name *Pictorial Scale of Fundamental M
 - Golnick, B., & Furtado, O., Jr. (2025). *Pictorial assessment of fundamental movement skills*. 2025 CSUNposium, California State University, Northridge.
 - Dobbs, I., Kohli, D., & Furtado, O. (2015). *A new pictorial instrument for assessing fundamental movement skill development: A pilot study*. 60th Annual Conference of the Western Society for Kinesiology and Wellness, Reno, NV.
 
-## Study team {#team}
-
-- **Brittney Golnick**, principal investigator. M.S. candidate, Kinesiology, California State University, Northridge.
-- **Ovande Furtado Jr., Ph.D.**, faculty advisor.
-
 ## Collaborators {#collaborators}
 
 PictoMotion has benefited from the help of students and colleagues along the way. Special thanks to **Ian Dobbs** and **Devyani Kohli**, who ran the first pilot study of the pictorial approach in 2015 and showed that raters using only pictures could agree well with an expert, and to **Brittney Golnick**, who is leading the current reliability study of PictoMotion for hopping and striking.
